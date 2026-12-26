@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>جزيرة المغامرة</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="menu" class="menu">
+    <div class="panel">
+      <div class="logo">🏝️</div>
+      <h1>جزيرة المغامرة</h1>
+      <p>استكشف الجزيرة واجمع البلورات مع أصدقائك!</p>
+      <label for="playerName">اسم اللاعب</label>
+      <input id="playerName" maxlength="16" placeholder="اكتب اسمك" autocomplete="nickname">
+      <button id="createBtn">إنشاء غرفة جديدة</button>
+      <div class="separator">أو انضم إلى صديق</div>
+      <input id="roomCode" maxlength="6" placeholder="رمز الغرفة" autocomplete="off">
+      <button id="joinBtn" class="secondary">دخول الغرفة</button>
+      <p id="message" class="message" role="status"></p>
+      <small>يمكن اللعب مع 2 إلى 4 لاعبين، وكل لاعب من هاتفه.</small>
+    </div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div class="topbar">
+      <div>رمز الغرفة: <b id="codeLabel">------</b> <button id="copyBtn" class="small">نسخ</button></div>
+      <button id="leaveBtn" class="small exit">خروج</button>
+    </div>
+    <div id="playersList" class="players"></div>
+    <div id="notice" class="notice"></div>
+    <div id="loading" class="loading">جارٍ تحميل الجزيرة...</div>
+    <div class="help">حرّك الدائرة أسفل اليسار للتنقّل واجمع البلورات الثمانية ✨</div>
+    <div id="joystick" aria-label="عصا التحكم"><div id="stick"></div></div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/game.js"></script>
+</body>
+</html>
