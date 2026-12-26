@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;font-family:Arial,Tahoma,sans-serif;background:#8ed7e8;color:#fff}
+body{touch-action:none}
+.hidden{display:none!important}
+.menu{position:fixed;inset:0;display:grid;place-items:center;padding:18px;background:linear-gradient(135deg,#123d50dd,#167a71bb)}
+.panel{width:min(420px,100%);padding:26px 22px;border-radius:24px;background:#102b3eee;box-shadow:0 18px 55px #001b2b66;text-align:center}
+.logo{font-size:48px}
+h1{margin:8px 0 6px;font-size:30px}
+p{line-height:1.6;color:#d8f4f2}
+label{display:block;text-align:right;margin:18px 2px 7px}
+input{width:100%;padding:14px;border:1px solid #8bcac4;border-radius:12px;background:#f5ffff;color:#123;font-size:17px;text-align:center;margin:6px 0}
+button{border:0;border-radius:12px;padding:14px 16px;background:#f5c84c;color:#23313a;font-size:17px;font-weight:bold;width:100%;margin-top:9px}
+button.secondary{background:#55d1c2}
+.separator{margin:17px 0 5px;color:#c6e8e5}
+small{display:block;margin-top:15px;color:#c6e8e5}
+.message{min-height:22px;color:#ffe38a}
+.topbar{position:fixed;z-index:5;top:12px;right:12px;left:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;background:#102b3dcc;padding:9px 12px;border-radius:13px;font-size:14px}
+.topbar button.small{width:auto;margin:0;padding:7px 11px;font-size:13px}
+.exit{background:#e97868;color:white}
+.players{position:fixed;z-index:4;top:66px;right:12px;background:#102b3dcc;padding:10px 13px;border-radius:12px;font-size:13px;line-height:1.7}
+.notice{position:fixed;z-index:6;top:125px;left:50%;transform:translateX(-50%);background:#102b3ddd;padding:10px 16px;border-radius:12px;white-space:nowrap;font-size:14px}
+.loading{position:fixed;z-index:7;inset:0;display:grid;place-items:center;background:#123d50aa;font-size:20px}
+.help{position:fixed;bottom:18px;right:15px;left:15px;text-align:center;text-shadow:0 2px 5px #123;font-size:13px}
+#joystick{position:fixed;z-index:8;bottom:28px;left:25px;width:114px;height:114px;border-radius:50%;background:#102b3d66;border:2px solid #ffffff88;touch-action:none}
+#stick{position:absolute;left:33px;top:33px;width:44px;height:44px;border-radius:50%;background:#ffffffcc;border:2px solid #fff;box-shadow:0 2px 8px #1238}
+canvas{display:block}
+@media(min-width:700px){#joystick{width:130px;height:130px}#stick{left:39px;top:39px}}
